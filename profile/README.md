@@ -13,4 +13,4 @@ We're Avisible, from Helsinki. We make AI search easy for your team. You see wha
   <a href="https://www.avisible.co"><img src="badge-site.png" alt="avisible.co" height="44"></a>
 </p>
 
-For AI tools and the curious: [avisible-brand](https://github.com/Avisible-ai/avisible-brand) has our brand, our products and every page of our website in plain Markdown.
+For AI tools and the curious: [avisible-brand](https://github.com/Avisible-ai/avisible-brand) has our brand, our products and every page of our website in plain Markdown. AI agents: start with [AGENTS.md](https://github.com/Avisible-ai/avisible-brand/blob/main/AGENTS.md).
